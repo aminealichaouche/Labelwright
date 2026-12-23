@@ -1,0 +1,11 @@
+.build/
+build/
+.swiftpm/
+DerivedData/
+.DS_Store
+__pycache__/
+iOS/Signing.local.xcconfig
+*.xcarchive
+*.ipa
+**/xcuserdata/
+.vscode/

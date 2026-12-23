@@ -1,0 +1,10 @@
+The files in this directory other than clzma.c and include/clzma.h are taken
+unmodified from the LZMA SDK by Igor Pavlov (https://www.7-zip.org/sdk.html,
+mirrored at https://github.com/ip7z/7zip, directory C/).
+
+LZMA SDK is placed in the public domain. Anyone is free to copy, modify,
+publish, use, compile, sell, or distribute the original LZMA SDK code, either
+in source code form or as a compiled binary, for any purpose, commercial or
+non-commercial, and by any means.
+
+clzma.c and include/clzma.h are part of Labelwright (MIT license).
